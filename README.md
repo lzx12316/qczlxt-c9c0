@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 汽车租赁系统**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/30.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/30.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -36,7 +35,7 @@
 </ul>
 <h3>3. 数据库设计要点</h3>
 <p>数据库选用 MySQL，遵循第三范式进行表结构设计。主要实体包括用户表 (<code>yonghu</code>)、车辆信息表 (<code>cheliangxinxi</code>)、品牌表 (<code>cheliangpinpai</code>)、颜色表 (<code>cheliangyanse</code>)、订单表 (<code>zulindingdanliebiao</code>)、还车记录表 (<code>haichejilu</code>)、评论表 (<code>discusscheliangxinxi</code>) 及收藏表 (<code>storeup</code>)。通过外键关联或业务字段映射保证数据一致性，支持多表联合查询以展示完整的车辆详情与订单状态。</p>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h2>功能模块</h2>
 <p>根据代码上下文中的 Controller 列表及截图功能展示，系统功能划分为前台用户端与后台管理端两大模块。</p>
 <h3>1. 前台用户端功能</h3>
@@ -128,62 +127,62 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台首页</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台首页"></a></p>
+<p><img src="images/02.jpg" alt="前台首页"></p>
 <h4>前台登录页</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="前台登录页"></a></p>
+<p><img src="images/03.jpg" alt="前台登录页"></p>
 <h4>前台注册页</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="前台注册页"></a></p>
+<p><img src="images/04.jpg" alt="前台注册页"></p>
 <h4>前台-车辆信息列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="前台-车辆信息列表"></a></p>
+<p><img src="images/05.jpg" alt="前台-车辆信息列表"></p>
 <h4>前台-系统公告列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="前台-系统公告列表"></a></p>
+<p><img src="images/06.jpg" alt="前台-系统公告列表"></p>
 <h4>前台-车辆信息评论列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="前台-车辆信息评论列表"></a></p>
+<p><img src="images/07.jpg" alt="前台-车辆信息评论列表"></p>
 <h4>前台个人中心</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="前台个人中心"></a></p>
+<p><img src="images/08.jpg" alt="前台个人中心"></p>
 <h4>前台-我的收藏列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="前台-我的收藏列表"></a></p>
+<p><img src="images/09.jpg" alt="前台-我的收藏列表"></p>
 <h4>前台-车辆信息-详情</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="前台-车辆信息-详情"></a></p>
+<p><img src="images/10.jpg" alt="前台-车辆信息-详情"></p>
 <h4>前台-系统公告-详情</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="前台-系统公告-详情"></a></p>
+<p><img src="images/11.jpg" alt="前台-系统公告-详情"></p>
 <h4>前台-车辆品牌列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="前台-车辆品牌列表"></a></p>
+<p><img src="images/12.jpg" alt="前台-车辆品牌列表"></p>
 <h4>前台-车辆颜色列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="前台-车辆颜色列表"></a></p>
+<p><img src="images/13.jpg" alt="前台-车辆颜色列表"></p>
 <h4>前台-还车记录列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="前台-还车记录列表"></a></p>
+<p><img src="images/14.jpg" alt="前台-还车记录列表"></p>
 <h4>前台-租赁订单列列表</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="前台-租赁订单列列表"></a></p>
+<p><img src="images/15.jpg" alt="前台-租赁订单列列表"></p>
 <h4>前台-车辆信息评论-详情</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/16.jpg" alt="前台-车辆信息评论-详情"></a></p>
+<p><img src="images/16.jpg" alt="前台-车辆信息评论-详情"></p>
 <h4>前台-还车记录-详情</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/17.jpg" alt="前台-还车记录-详情"></a></p>
+<p><img src="images/17.jpg" alt="前台-还车记录-详情"></p>
 <h4>前台-租赁订单列-详情</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/18.jpg" alt="前台-租赁订单列-详情"></a></p>
+<p><img src="images/18.jpg" alt="前台-租赁订单列-详情"></p>
 <h3>后台管理端</h3>
 <h4>后台-车辆品牌</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/19.jpg" alt="后台-车辆品牌"></a></p>
+<p><img src="images/19.jpg" alt="后台-车辆品牌"></p>
 <h4>后台-车辆信息</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/20.jpg" alt="后台-车辆信息"></a></p>
+<p><img src="images/20.jpg" alt="后台-车辆信息"></p>
 <h4>后台-车辆颜色</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/21.jpg" alt="后台-车辆颜色"></a></p>
+<p><img src="images/21.jpg" alt="后台-车辆颜色"></p>
 <h4>后台-系统配置</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/22.jpg" alt="后台-系统配置"></a></p>
+<p><img src="images/22.jpg" alt="后台-系统配置"></p>
 <h4>后台-车辆信息评论</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/23.jpg" alt="后台-车辆信息评论"></a></p>
+<p><img src="images/23.jpg" alt="后台-车辆信息评论"></p>
 <h4>后台-还车记录</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/24.jpg" alt="后台-还车记录"></a></p>
+<p><img src="images/24.jpg" alt="后台-还车记录"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/25.jpg" alt="后台首页"></a></p>
+<p><img src="images/25.jpg" alt="后台首页"></p>
 <h4>后台-登录</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/26.jpg" alt="后台-登录"></a></p>
+<p><img src="images/26.jpg" alt="后台-登录"></p>
 <h4>后台-公告信息</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/27.jpg" alt="后台-公告信息"></a></p>
+<p><img src="images/27.jpg" alt="后台-公告信息"></p>
 <h4>后台-收藏</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/28.jpg" alt="后台-收藏"></a></p>
+<p><img src="images/28.jpg" alt="后台-收藏"></p>
 <h4>后台-租赁订单列</h4>
-<p><a href="https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/29.jpg" alt="后台-租赁订单列"></a></p>
+<p><img src="images/29.jpg" alt="后台-租赁订单列"></p>
 
 ---
 
@@ -192,9 +191,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 汽车租赁系统 |
-| 运行截图 | 本文 29 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github](https://geekcode.top/archives/%E6%B1%BD%E8%BD%A6%E7%A7%9F%E8%B5%81%E7%B3%BB%E7%BB%9F?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 29 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
